@@ -199,7 +199,7 @@ function detailHtml(m, related) {
   <h2>Xem phim ở đâu?</h2>
   <p>Tìm phim trên các nền tảng hợp pháp hoặc xem review, trailer chính thức:</p>
   <div class="btns">
-    <a class="yt" href="${yt}" target="_blank" rel="noopener noreferrer">▶ Review &amp; Trailer trên YouTube</a>
+    <a class="yt" href="${yt}" target="_blank" rel="noopener noreferrer">▶ Review &amp; Trailer </a>
     <a href="https://www.netflix.com/search?q=${q}" target="_blank" rel="noopener noreferrer">Netflix</a>
     <a href="https://www.disneyplus.com/search?q=${q}" target="_blank" rel="noopener noreferrer">Disney+</a>
     <a href="https://tv.apple.com/search?term=${q}" target="_blank" rel="noopener noreferrer">Apple TV+</a>
