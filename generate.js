@@ -1,7 +1,7 @@
 const fs = require('fs');
 
 const API_KEY = process.env.TMDB_API_KEY;
-const DOMAIN = 'https://reviewphim24h.netlify.app';
+const DOMAIN = '[https://reviewphim24h.github.io](https://reviewphim24h.github.io)';
 
 function slugify(text) {
   return text.toString().toLowerCase()
