@@ -1,0 +1,29 @@
+name: Tu dong cap nhat phim moi ngay
+
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Sinh trang phim moi
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node generate.js
+      - name: Luu len GitHub de Netlify tu deploy
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "Auto Bot"
+          git add .
+          git commit -m "Cap nhat phim moi tu dong" || exit 0
+          git push
